@@ -1,0 +1,30 @@
+{
+  "name": "pluginkit",
+  "description": "For AI providers building a LiveKit Agents plugin. Drafts the docs page for each model type in the LiveKit house style, checks it against the plugin code, and prepares the submission for the LiveKit plugin partner form or launch form. Includes the LiveKit Docs MCP server.",
+  "author": {
+    "name": "LiveKit",
+    "url": "https://livekit.io"
+  },
+  "homepage": "https://github.com/livekit/pluginkit",
+  "repository": "https://github.com/livekit/pluginkit",
+  "license": "MIT",
+  "keywords": [
+    "livekit",
+    "livekit-agents",
+    "plugins",
+    "plugin-partners",
+    "documentation",
+    "speech-to-text",
+    "text-to-speech",
+    "llm",
+    "realtime",
+    "avatars",
+    "mcp"
+  ],
+  "mcpServers": {
+    "livekit-docs": {
+      "type": "http",
+      "url": "https://docs.livekit.io/mcp"
+    }
+  }
+}
